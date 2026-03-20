@@ -1,0 +1,29 @@
+.my-appts-page { padding-bottom: 3rem; }
+
+.appts-list { display: flex; flex-direction: column; gap: 1rem; }
+
+.appt-card { padding: 1.25rem; transition: transform 0.2s; }
+.appt-card:hover { transform: translateY(-1px); }
+.appt-card.cancelled { opacity: 0.7; }
+
+.appt-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.875rem; }
+.appt-doctor { display: flex; align-items: center; gap: 0.625rem; }
+.appt-doctor-name { font-weight: 600; font-size: 0.95rem; }
+.appt-spec { font-size: 0.8rem; color: var(--primary); }
+.appt-badges { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+.appt-details { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 0.875rem; }
+.appt-detail { display: flex; align-items: center; gap: 0.375rem; font-size: 0.8rem; color: var(--text-muted); }
+
+.appt-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 0.875rem; border-top: 1px solid var(--border); }
+.appt-cost { font-weight: 600; color: var(--success); }
+
+.empty-state {
+  padding: 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-muted);
+}

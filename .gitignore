@@ -1,0 +1,14 @@
+# Environment files
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.log
+
+# Node
+node_modules/
+dist/
